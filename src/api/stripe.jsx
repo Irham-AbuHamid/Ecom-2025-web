@@ -2,7 +2,7 @@ import axios from "axios"
 
 export const payment = async (token) =>
   await axios.post(
-    `${import.meta.env.VITE_API_URL}/api/user/create-payment-intent`,
+    `https://ecom-2025-api.vercel.app/api/user/create-payment-intent`,
     {},
     {
       headers: {
